@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ora. sneakers</title>
+<meta name="claude:search" content="A multi-page concept website for ora., a fictional handmade Italian sneaker brand. It opens with a cobalt curtain that splits a giant sneaker in half, then shows a live 3D lineup of textured leather sneakers; pages include the collection, product pages with a draggable 3D turntable and sizes, an atelier page where a shoe is built piece by piece and packed into its box, services, journal and about. Dark charcoal with a cobalt accent, in the style of a premium sneaker launch site.">
+<meta name="theme-color" content="#0F0F12">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="preload" href="./fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Anybody;src:url(./fonts/anybody.woff2)format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap}</style>
+  <script type="module" crossorigin src="./assets/index-ysgrjK1L.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C9S5Cu2-.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="nine" viewBox="0 0 100 100"><path d="M50 16 A34 34 0 1 1 16 50" fill="none" stroke="currentColor" stroke-width="14"/><circle cx="25.6" cy="25.6" r="7.5" fill="currentColor"/></symbol></svg>
+
+<div class="curtain on" id="curtain" aria-hidden="true">
+ <div class="ct l grain"><span class="word">ora.</span><img class="shoe" src="./img/curtain.webp" alt=""></div>
+ <div class="ct r grain"><span class="word">ora.</span><img class="shoe" src="./img/curtain.webp" alt=""></div>
+ <div class="ct-mid" id="ctmid"><svg viewBox="0 0 100 100"><path class="dial" d="M50 16 A34 34 0 1 1 16 50" fill="none" stroke="#fff" stroke-width="14"/><circle class="dot" cx="25.6" cy="25.6" r="7.5" fill="#fff"/></svg><small class="shimmer" data-text="opening drop 01">opening drop 01</small></div>
+</div>
+
+<header class="nav glass" id="nav">
+ <a class="logo" href="#home" aria-label="ora. home"><svg><use href="#nine"/></svg>ora.</a>
+ <ul>
+  <li><a href="#collection" data-nav="collection">collection</a></li>
+  <li><a href="#atelier" data-nav="atelier">atelier</a></li>
+  <li><a href="#services" data-nav="services">services</a></li>
+  <li><a href="#journal" data-nav="journal">journal</a></li>
+  <li><a href="#about" data-nav="about">about</a></li>
+ </ul>
+ <button class="iconbtn bag-btn" id="bagbtn" type="button" aria-label="open bag"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><b id="bagcount"></b></button>
+ <a class="btn cobalt sm drop" href="#uno-cobalt">drop 01</a>
+ <button class="iconbtn menu-btn" id="menubtn" type="button" aria-label="open menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h16M4 16h16"/></svg></button>
+</header>
+<nav class="menu" id="menu" aria-label="menu">
+ <button class="iconbtn x" id="menux" type="button" aria-label="close menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+ <a href="#home">home</a><a href="#collection">collection</a><a href="#uno-cobalt">drop 01</a><a href="#atelier">atelier</a><a href="#services">services</a><a href="#journal">journal</a><a href="#about">about</a>
+</nav>
+
+<canvas id="gl" role="img" aria-label="3D ora. sneakers"></canvas>
+
+<main id="app">
+
+<!-- ============================== HOME -->
+<section class="page" data-page="home">
+ <div class="hero">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="stage" data-stage="home" aria-hidden="true"></div>
+  <div class="hero-copy">
+   <p class="kicker" data-reveal><svg><use href="#nine"/></svg>drop 01 is live. 300 numbered pairs.</p>
+   <h1 class="h1" data-reveal style="--d:1">nine hours.<br>one pair.</h1>
+   <p class="lede" data-reveal style="--d:2">handmade sneakers from one bench in the marche, italy. stitched, numbered and resoleable.</p>
+   <div class="ctas" data-reveal style="--d:3"><a class="btn cobalt" href="#uno-cobalt">shop drop 01</a><a class="btn ghost" href="#atelier">watch one get made</a></div>
+  </div>
+  <p class="hint">tap a pair to open it</p>
+ </div>
+ <div class="marquee" aria-label="drop 01, 300 numbered pairs, made by hand in the marche"><div class="track" aria-hidden="true"><span>drop 01 is live<svg><use href="#nine"/></svg></span><span>300 numbered pairs<svg><use href="#nine"/></svg></span><span>made by hand in the marche<svg><use href="#nine"/></svg></span><span>stitched, not glued<svg><use href="#nine"/></svg></span><span>nine hours a pair<svg><use href="#nine"/></svg></span><span>drop 01 is live<svg><use href="#nine"/></svg></span><span>300 numbered pairs<svg><use href="#nine"/></svg></span><span>made by hand in the marche<svg><use href="#nine"/></svg></span><span>stitched, not glued<svg><use href="#nine"/></svg></span><span>nine hours a pair<svg><use href="#nine"/></svg></span></div></div>
+
+ <section class="block range">
+  <div class="wrap sec-head"><div><h2 class="h2" data-reveal>the range.</h2><p class="lede" data-reveal style="--d:1">six pairs on one last. drag through them.</p></div><a class="btn ghost" href="#collection" data-reveal>see the collection</a></div>
+  <div class="range-track" id="range"></div>
+ </section>
+
+ <section class="block wrap split">
+  <div class="photo" data-reveal><img src="./img/detail-heel.webp" alt="close-up of the heel tab with g.r. pressed into it" loading="lazy"></div>
+  <div>
+   <h2 class="h2" data-reveal>nine hours at one bench.</h2>
+   <p class="lede" data-reveal style="--d:1">every pair is cut, stitched and lasted by one person. no conveyor, no glue line. when the sole wears out, it comes back to the same bench.</p>
+   <div class="stats" data-reveal style="--d:2"><div><b class="num">9 h</b><span>to make one pair</span></div><div><b class="num">8</b><span>pieces of leather, rubber and cotton</span></div><div><b class="num">300</b><span>numbered pairs in drop 01</span></div><div><b class="num">31</b><span>years giulia has been at the bench</span></div></div>
+   <p data-reveal style="--d:3;margin-top:30px"><a class="link" href="#atelier">watch a pair get made</a></p>
+  </div>
+ </section>
+
+ <section class="block wrap nine" id="nine-sec">
+  <svg class="big" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="34" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="14"/><path class="dial" d="M50 16 A34 34 0 1 1 16 50" fill="none" stroke="#2F5BFF" stroke-width="14"/><circle cx="25.6" cy="25.6" r="7.5" fill="#F2F0EC"/></svg>
+  <div>
+   <p class="kicker" data-reveal>our mark</p>
+   <h2 class="h2" data-reveal style="--d:1">a dial filled to nine hours.</h2>
+   <p class="lede" data-reveal style="--d:2">the nine is a clock face at the hours one pair takes. read it fast and it says o. it is stitched onto every heel quarter as a small leather patch.</p>
+   <p data-reveal style="--d:3;margin-top:26px"><a class="link" href="#journal">why we drew it</a></p>
+  </div>
+ </section>
+
+ <section class="block wrap">
+  <div class="sec-head"><h2 class="h2" data-reveal>after you buy them.</h2><a class="btn ghost" href="#services" data-reveal>all services</a></div>
+  <div class="tiles">
+   <a class="tile" href="#services" data-reveal><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 17h18M5 17l2-6h10l2 6M8 11V8h8v3"/></svg></span><h3 class="h3">resoling</h3><p>send them back and we restitch a new sole on the same bench.</p><span class="price">€85, back in 3 weeks</span></a>
+   <a class="tile" href="#services" data-reveal style="--d:1"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 20V9l6-5 6 5v11z"/><path d="M10 20v-5h4v5"/></svg></span><h3 class="h3">care kit</h3><p>neutral cream, a horsehair brush, a cloth and a spare pair of laces.</p><span class="price">€35</span></a>
+   <a class="tile" href="#services" data-reveal style="--d:2"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><h3 class="h3">made to order</h3><p>choose the leather, the sole and the colour of your nine.</p><span class="price">from €520, 6 weeks</span></a>
+  </div>
+ </section>
+
+ <section class="block wrap">
+  <div class="sec-head"><h2 class="h2" data-reveal>from the journal.</h2><a class="btn ghost" href="#journal" data-reveal>read the journal</a></div>
+  <div class="posts" id="posts-home"></div>
+ </section>
+
+ <section class="wrap" style="padding-bottom:80px">
+  <div class="cta-band grain" data-reveal>
+   <svg class="mark-bg" aria-hidden="true"><use href="#nine"/></svg>
+   <div><h2 class="h2">get on the drop 01 list.</h2><p class="lede">one email when the next pairs are ready. nothing else.</p></div>
+   <div><form class="inline list-form" novalidate><label class="sr" for="em1">email address</label><input id="em1" type="email" placeholder="you@example.com" autocomplete="email" inputmode="email"><button class="btn" type="submit" style="--bgc:#fff;--fg:var(--cobalt-deep);--fill:var(--void);--fgh:#fff">join the list</button></form><p class="note" aria-live="polite"></p></div>
+  </div>
+ </section>
+</section>
+
+<!-- ============================== COLLECTION -->
+<section class="page" data-page="collection">
+ <div class="wrap page-head">
+  <h1 class="h1" data-reveal>the collection.</h1>
+  <p class="lede" data-reveal style="--d:1">six pairs on one last. each is made to order in nine hours and shipped from the marche.</p>
+  <div class="chips" role="group" aria-label="filter the collection" data-reveal style="--d:2">
+   <button class="chip" type="button" data-f="all" aria-pressed="true">all</button>
+   <button class="chip" type="button" data-f="nappa" aria-pressed="false">nappa</button>
+   <button class="chip" type="button" data-f="suede" aria-pressed="false">suede</button>
+   <button class="chip" type="button" data-f="limited" aria-pressed="false">limited</button>
+  </div>
+ </div>
+ <div class="wrap grid" id="grid"></div>
+ <section class="wrap" style="padding:90px 0">
+  <div class="panel split" data-reveal style="gap:30px"><div><h2 class="h2">none of them quite yours?</h2><p class="lede">choose the leather, the sole and the colour of your nine. giulia makes it in six weeks.</p></div><div><a class="btn cobalt" href="#services">start a made-to-order pair</a></div></div>
+ </section>
+</section>
+
+<!-- ============================== PRODUCT -->
+<section class="page" data-page="product">
+ <div class="pd">
+  <div class="stage" data-stage="product"><div class="hit" id="hit" aria-hidden="true"></div><p class="hint">drag to turn it</p></div>
+  <div class="pd-info" id="pd"></div>
+ </div>
+ <section class="wrap block" style="padding-top:40px"><div class="sec-head"><h2 class="h2">more from the range.</h2></div><div class="grid" id="more"></div></section>
+</section>
+
+<!-- ============================== ATELIER -->
+<section class="page" data-page="atelier">
+ <div class="at">
+  <div class="stage" data-stage="atelier">
+   <svg class="table" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g id="pc-upper" class="pc"><path class="cut" d="M624 410 1234 378 1279 371 1314 361 1371 343 1392 339 1411 337 1410 316 1405 303 1397 292 1385 282 1370 274 1347 267 1307 262 1275 256 1242 246 1215 236 1188 224 1166 213 1125 190 1110 184 1088 177 1058 163 1028 152 995 144 958 138 945 138 857 142 857 153 862 157 869 178 880 203 890 220 890 222 878 229 838 243 819 247 804 249 786 249 756 246 748 244 734 238 679 212 663 209 650 209 634 210 628 255 624 308 623 369Z"/><path class="st" d="M632 401 1225 370 1258 365 1281 360 1362 335 1383 331 1403 329 1402 325 1397 312 1389 301 1377 290 1362 283 1339 276 1299 270 1267 265 1234 255 1207 245 1180 233 1158 222 1117 199 1102 192 1081 186 1052 172 1030 164 987 153 952 147 937 146 870 150 873 161 888 194 898 211 899 230 886 237 847 251 825 256 796 258 778 257 748 255 740 253 726 247 671 221 660 218 643 218 637 263 633 313 631 359Z"/><text transform="translate(1012 278) rotate(-3)" text-anchor="middle">upper, cut 1</text></g><g id="pc-lining" class="pc"><path class="cut" d="M634 469 635 474 637 476 637 479 629 513 620 570 615 623 613 658 1199 678 1222 677 1246 674 1270 670 1335 655 1348 653 1370 653 1370 635 1371 632 1369 631 1366 620 1360 610 1355 606 1339 594 1328 589 1315 584 1264 572 1243 566 1215 555 1188 542 1160 526 1111 493 1099 486 1057 468 1031 460 1008 455 951 447 924 447 918 450 912 449 905 455 883 493 856 503 821 511 807 512 782 511 748 505 739 501 727 494 685 468 673 464 645 459 640 460 636 464Z"/><path class="st" d="M622 650 922 660 923 657 1078 663 1078 666 1105 667 1105 664 1162 666 1162 669 1191 669 1226 667 1254 663 1327 647 1340 645 1362 644 1362 640 1361 639 1357 627 1351 618 1339 607 1327 600 1303 591 1256 580 1234 574 1206 562 1180 549 1152 534 1101 499 1072 485 1045 475 1017 466 959 457 935 455 931 456 926 459 918 458 912 464 891 501 864 511 828 519 815 521 777 519 740 512 731 509 718 502 676 476 667 473 648 469 645 471 645 487 638 518 630 564 625 603Z"/><text transform="translate(995 576) rotate(2)" text-anchor="middle">lining, cut 1</text></g><g id="pc-sole" class="pc"><path class="cut" d="M1399 765 1397 761 1392 760 1379 761 1175 793 1095 798 606 806 602 807 600 811 601 832 603 834 603 846 601 847 603 876 604 879 608 882 617 884 1199 874 1243 870 1282 863 1359 842 1390 838 1396 836 1398 833 1400 829 1399 800 1397 799 1397 788 1399 786Z"/><path class="st" d="M611 815 609 820 609 824 611 825 612 854 610 855 611 867 612 870 616 874 622 875 629 875 629 862 637 862 637 861 646 860 628 860 628 839 631 839 631 814 615 814Z"/><path class="st" d="M1388 770 1385 769 1373 771 1372 782 1356 785 1355 786 1346 787 1346 789 1342 789 1341 790 1336 790 1336 800 1353 796 1373 796 1373 820 1365 821 1365 822 1361 822 1361 823 1356 823 1356 825 1347 825 1352 826 1352 833 1382 829 1387 828 1390 824 1391 821 1391 809 1388 808 1388 779 1390 778 1390 774Z"/><text transform="translate(1000 838) rotate(-1)" text-anchor="middle">sole, moulded</text></g><g id="pc-toe_cap" class="pc"><path class="cut" d="M138 882 168 886 200 888 229 887 308 880 330 880 348 883 350 863 350 856 347 842 341 831 331 819 318 809 296 797 232 773 225 782 188 816 169 836 151 859 143 872Z"/><path class="st" d="M154 875 187 878 211 878 237 876 288 871 309 870 328 871 340 873 341 868 339 854 334 842 328 833 314 820 297 808 288 804 237 786 186 835 169 854Z"/><text transform="translate(250 854) rotate(9)" text-anchor="middle">toe cap, cut 1</text></g><g id="pc-heel_counter" class="pc"><path class="cut" d="M375 759 372 803 373 848 375 893 379 928 578 904 576 895 570 881 563 871 555 861 541 847 528 836 482 801 451 770 428 761 411 756 390 756 376 758Z"/><path class="st" d="M383 765 381 809 381 842 382 878 386 920 567 898 564 890 552 873 539 860 513 838 476 809 444 778 426 771 409 765 399 764 387 764Z"/><text transform="translate(468 848) rotate(-7)" text-anchor="middle">heel counter, cut 1</text></g><g id="pc-eyestays" class="pc"><path class="cut" d="M627 127 630 124 645 98 650 90 656 84 660 83 664 83 679 92 687 94 782 99 808 102 849 110 858 110 865 115 867 113 873 114 891 126 893 124 854 96 824 82 799 72 778 65 761 61 701 51 668 49 661 52 653 60 632 97 629 101Z"/><path class="st" d="M658 74 673 75 681 81 694 86 791 91 833 98 800 83 769 73 752 69 685 58 672 59 665 64Z"/><text transform="translate(762 112) rotate(4)" text-anchor="middle">eyestays, cut 2</text></g><g id="pc-heel_tab" class="pc" transform="translate(585 104) rotate(16)"><rect class="cut" x="-13" y="-26" width="26" height="52" rx="7"/><rect class="st" x="-9.5" y="-22.5" width="19" height="45" rx="5"/><text x="22" y="4">heel tab, cut 1</text></g><g id="pc-laces" class="pc"><path class="cut" d="M1155 712L1400 676M1155 719L1400 683"/><text transform="translate(1228 720) rotate(-8.4)">laces, 2 at 120 cm</text></g></svg>
+   <div class="hud glass"><span class="clock" id="clock" role="img" aria-label="00:00 hours at the bench"></span><small>at the bench</small><span class="sewn"><s id="sewn"></s></span></div>
+  </div>
+  <div class="chapters">
+   <section class="ch" id="at-box" data-i="0"><div class="copy glass">
+    <p class="meta"><span>the box</span><span>pair 001 of 300</span></p>
+    <h1 class="word big">nine hours.<br>one pair.</h1>
+    <p class="detail">this is how one uno gets made, from eight pieces to a closed box. scroll to open it.</p>
+   </div></section>
+   <section class="ch" id="at-pieces" data-i="1"><div class="copy glass">
+    <p class="meta"><span>inside the box</span><span>00:00</span></p>
+    <h2 class="word big">every pair starts as nothing.</h2>
+    <p class="detail">eight pieces of leather, rubber and cotton. one pair of hands puts them together, in this order.</p>
+    <ol class="parts"><li>sole</li><li>lining</li><li>upper</li><li>toe cap</li><li>heel counter</li><li>eyestays</li><li>heel tab</li><li>laces</li></ol>
+   </div></section>
+   <section class="ch" id="at-sole" data-i="2"><div class="copy glass">
+    <p class="meta"><span>step 1 of 7</span><span>00:00 to 00:40</span></p>
+    <h2 class="word">sole</h2>
+    <p class="line">natural rubber. stitched, not glued.</p>
+    <p class="detail">a channel is cut into the rubber and the upper is stitched straight through it. when it wears down, it can be resoled.</p>
+    <dl class="spec"><dt>material</dt><dd>natural rubber cupsole</dd><dt>construction</dt><dd>hand-stitched, resoleable</dd><dt>at the bench</dt><dd>40 min</dd></dl>
+   </div></section>
+   <section class="ch" id="at-lining" data-i="3"><div class="copy glass">
+    <p class="meta"><span>step 2 of 7</span><span>00:40 to 01:20</span></p>
+    <h2 class="word">lining</h2>
+    <p class="line">soft calf. you feel it before you see it.</p>
+    <p class="detail">unbleached calf inside, with a padded collar that settles to the shape of your heel in the first week.</p>
+    <dl class="spec"><dt>material</dt><dd>vegetable-tanned calf</dd><dt>collar</dt><dd>padded, 9 mm</dd><dt>at the bench</dt><dd>40 min</dd></dl>
+   </div></section>
+   <section class="ch" id="at-upper" data-i="4"><div class="copy glass">
+    <p class="meta"><span>step 3 of 7</span><span>01:20 to 03:30</span></p>
+    <h2 class="word">upper</h2>
+    <p class="line">full-grain nappa, cut by hand from one hide.</p>
+    <p class="detail">both shoes in a pair come from the same hide, so the grain matches left to right. the nine is stitched on at this step.</p>
+    <dl class="spec"><dt>material</dt><dd>full-grain nappa, 1.2 mm</dd><dt>the nine</dt><dd>leather patch, hand-stitched</dd><dt>at the bench</dt><dd>2 h 10 min</dd></dl>
+   </div></section>
+   <section class="ch" id="at-structure" data-i="5"><div class="copy glass">
+    <p class="meta"><span>step 4 of 7</span><span>03:30 to 05:00</span></p>
+    <h2 class="word">structure</h2>
+    <p class="line">a stiff toe and a firm heel. the shape stays.</p>
+    <p class="detail">the toe cap and heel counter are skived thin at the edges, so you get the structure without the ridge.</p>
+    <dl class="spec"><dt>toe cap</dt><dd>suede over leatherboard</dd><dt>heel counter</dt><dd>moulded, then stitched</dd><dt>at the bench</dt><dd>1 h 30 min</dd></dl>
+   </div></section>
+   <section class="ch" id="at-eyestays" data-i="6"><div class="copy glass">
+    <p class="meta"><span>step 5 of 7</span><span>05:00 to 06:15</span></p>
+    <h2 class="word">eyestays</h2>
+    <p class="line">nine stitches to the inch. counted.</p>
+    <p class="detail">six eyelets a side, set into reinforced eyestays. the stitch line is checked with a ruler, not by eye.</p>
+    <dl class="spec"><dt>eyelets</dt><dd>6 a side, brushed metal</dd><dt>stitching</dt><dd>9 to the inch</dd><dt>at the bench</dt><dd>1 h 15 min</dd></dl>
+   </div></section>
+   <section class="ch" id="at-stamp" data-i="7"><div class="copy glass">
+    <p class="meta"><span>step 6 of 7</span><span>06:15 to 07:30</span></p>
+    <h2 class="word">stamp</h2>
+    <p class="line">her initials, pressed by hand.</p>
+    <p class="detail">giulia presses g.r. into the heel tab. the nine says ora. made it; the tab says who.</p>
+    <dl class="spec"><dt>heel tab</dt><dd>suede, edge-painted</dd><dt>mark</dt><dd>g.r., debossed by hand</dd><dt>at the bench</dt><dd>1 h 15 min</dd></dl>
+   </div></section>
+   <section class="ch" id="at-laces" data-i="8"><div class="copy glass">
+    <p class="meta"><span>step 7 of 7</span><span>07:30 to 08:45</span></p>
+    <h2 class="word">laces</h2>
+    <p class="line">waxed cotton. the last step, the first thing you touch.</p>
+    <p class="detail">laced, creamed and checked in daylight before the pair leaves the bench.</p>
+    <dl class="spec"><dt>laces</dt><dd>waxed cotton, 120 cm</dd><dt>aglets</dt><dd>brushed metal</dd><dt>at the bench</dt><dd>1 h 15 min</dd></dl>
+   </div></section>
+   <section class="ch" id="at-aura" data-i="9"><div class="copy glass">
+    <p class="meta"><span>finished</span><span>09:00</span></p>
+    <h2 class="word big">+9 hours of aura.</h2>
+    <p class="line">nine hours, one pair.</p>
+    <p class="detail">the nine on the side, her initials on the heel. nothing else.</p>
+   </div></section>
+   <section class="ch" id="at-maker" data-i="10"><div class="copy glass">
+    <svg class="sig" aria-label="signature of giulia r." role="img" xmlns="http://www.w3.org/2000/svg" viewBox="-40 -772 2888 886" ><path  d="M64 -85Q97 -59 161 -59Q188 -59 225 -64Q260 -105 366.0 -256.5Q472 -408 528 -462Q532 -465 532.0 -470.5Q532 -476 529 -476L462 -436Q396 -396 300.0 -356.0Q204 -316 131 -316Q21 -316 21 -385Q21 -425 59 -482Q0 -485 0 -509Q0 -514 4.5 -519.0Q9 -524 12.0 -524.0Q15 -524 33.5 -517.5Q52 -511 80 -510Q148 -596 253.0 -664.0Q358 -732 437 -732Q482 -732 482 -709Q482 -680 420.0 -630.0Q358 -580 265.5 -536.5Q173 -493 99 -484Q77 -446 77 -417Q77 -354 185 -354Q246 -354 356.0 -402.5Q466 -451 578 -537Q733 -658 754 -681Q760 -690 766.5 -690.0Q773 -690 778.0 -685.0Q783 -680 783.0 -674.0Q783 -668 776 -664Q695 -599 615.0 -512.5Q535 -426 486.5 -361.5Q438 -297 371.5 -204.0Q305 -111 278 -75Q343 -92 402.0 -117.5Q461 -143 473 -157Q483 -157 483 -146Q483 -131 410.5 -99.5Q338 -68 256 -47Q158 74 83 74Q53 74 38.5 42.5Q24 11 24.0 -25.5Q24 -62 30.5 -84.5Q37 -107 45.5 -107.0Q54 -107 57.0 -104.0Q60 -101 61.5 -94.5Q63 -88 64 -85ZM387 -697Q335 -697 252.5 -639.5Q170 -582 119 -513Q209 -527 313.5 -588.5Q418 -650 418 -682Q418 -697 387 -697ZM102 25Q141 25 198 -34Q160 -28 118.0 -28.0Q76 -28 56 -48Q48 -47 48.0 -31.5Q48 -16 50.5 -5.5Q53 5 65.5 15.0Q78 25 102 25Z M671.5 -302.0Q681 -302 686.5 -296.0Q692 -290 692.0 -279.0Q692 -268 677.0 -251.0Q662 -234 651.0 -234.0Q640 -234 635.0 -240.5Q630 -247 630.0 -255.5Q630 -264 646.0 -283.0Q662 -302 671.5 -302.0ZM754 -167Q762 -172 766.5 -172.0Q771 -172 771 -166V-163Q775 -163 717.5 -119.0Q660 -75 594.5 -31.0Q529 13 512 13Q483 13 483 -11Q483 -40 533.0 -120.5Q583 -201 606 -201Q623 -201 623.0 -188.0Q623 -175 577.0 -117.0Q531 -59 531 -34Q531 -20 541.5 -20.0Q552 -20 594 -48Q669 -98 732 -149Z M772 -13Q772 -28 786.5 -52.0Q801 -76 802.0 -80.0Q803 -84 800.0 -84.0Q797 -84 791.5 -78.5Q786 -73 730.5 -36.5Q675 0 654 0Q640 0 640.0 -18.0Q640 -36 696.0 -111.0Q752 -186 775 -186Q780 -186 784.5 -181.5Q789 -177 789.0 -174.5Q789 -172 737.5 -113.0Q686 -54 686 -37Q686 -33 690 -33Q709 -33 772.0 -84.0Q835 -135 861.5 -163.0Q888 -191 903.0 -191.0Q918 -191 918 -178Q918 -170 912.0 -162.0Q906 -154 889.5 -133.5Q873 -113 859 -95Q820 -45 820.0 -32.5Q820 -20 830.5 -20.0Q841 -20 882 -48Q958 -98 1021 -149L1043 -167Q1050 -172 1055.0 -172.0Q1060 -172 1060 -166V-163Q1064 -163 1006.5 -119.0Q949 -75 883.5 -31.0Q818 13 801 13Q772 13 772 -13Z M1282 -166Q1289 -171 1295.0 -171.0Q1301 -171 1301 -164V-162Q1197 -76 1143 -42Q1073 11 1025 11Q983 11 983 -39Q983 -106 1069.5 -237.5Q1156 -369 1264.0 -474.0Q1372 -579 1427 -579Q1452 -579 1452 -557Q1452 -502 1320.5 -375.5Q1189 -249 1062 -160Q1025 -89 1025.0 -52.0Q1025 -15 1051.0 -15.0Q1077 -15 1119 -45Q1190 -87 1257 -145ZM1402 -547Q1360 -547 1253.0 -426.0Q1146 -305 1076 -184Q1191 -266 1301.0 -384.5Q1411 -503 1411 -538Q1411 -547 1402 -547Z M1390.5 -302.0Q1400 -302 1405.5 -296.0Q1411 -290 1411.0 -279.0Q1411 -268 1396.0 -251.0Q1381 -234 1370.0 -234.0Q1359 -234 1354.0 -240.5Q1349 -247 1349.0 -255.5Q1349 -264 1365.0 -283.0Q1381 -302 1390.5 -302.0ZM1473 -167Q1481 -172 1485.5 -172.0Q1490 -172 1490 -166V-163Q1494 -163 1436.5 -119.0Q1379 -75 1313.5 -31.0Q1248 13 1231 13Q1202 13 1202 -11Q1202 -40 1252.0 -120.5Q1302 -201 1325 -201Q1342 -201 1342.0 -188.0Q1342 -175 1296.0 -117.0Q1250 -59 1250 -34Q1250 -20 1260.5 -20.0Q1271 -20 1313 -48Q1388 -98 1451 -149Z M1574 -120Q1568 -120 1568.0 -124.5Q1568 -129 1575 -135Q1608 -162 1608 -184Q1608 -198 1583 -200Q1538 -199 1475.5 -135.0Q1413 -71 1413 -39Q1413 -28 1425.5 -28.0Q1438 -28 1459 -45Q1478 -57 1530 -105Q1542 -117 1553 -117Q1567 -117 1567 -104Q1567 -99 1564.0 -96.0Q1561 -93 1553.0 -83.5Q1545 -74 1539 -66Q1521 -40 1521 -32Q1521 -12 1537 -12Q1558 -12 1616.0 -50.5Q1674 -89 1722 -128L1770 -166Q1777 -171 1783.0 -171.0Q1789 -171 1789 -164V-162Q1712 -97 1626.5 -40.0Q1541 17 1514 17Q1482 17 1482 -17Q1482 -25 1485.0 -32.0Q1488 -39 1488.0 -42.0Q1488 -45 1486 -46Q1483 -46 1447.5 -19.0Q1412 8 1385.5 8.0Q1359 8 1359.0 -20.0Q1359 -48 1396.5 -95.5Q1434 -143 1497.0 -182.0Q1560 -221 1620 -221Q1634 -221 1643.5 -214.0Q1653 -207 1653.0 -192.5Q1653 -178 1624.0 -149.0Q1595 -120 1574 -120Z M2337 -427Q2337 -436 2321 -437Q2271 -336 2177.0 -213.5Q2083 -91 1999.5 -10.0Q1916 71 1887.5 71.0Q1859 71 1859 47Q1859 -9 1997.5 -178.5Q2136 -348 2308 -494Q2325 -543 2325.0 -581.5Q2325 -620 2303.5 -647.5Q2282 -675 2246 -688Q2182 -711 2111 -711Q1947 -711 1945 -656Q1945 -635 1970.0 -619.5Q1995 -604 2031.5 -592.0Q2068 -580 2104.5 -565.5Q2141 -551 2166.5 -524.0Q2192 -497 2192.0 -466.0Q2192 -435 2182.5 -435.0Q2173 -435 2173 -447Q2173 -484 2131.0 -511.0Q2089 -538 2039.0 -552.5Q1989 -567 1947.0 -591.0Q1905 -615 1905.0 -642.5Q1905 -670 1926.0 -687.5Q1947 -705 1979 -714Q2043 -730 2095.0 -730.0Q2147 -730 2189.5 -723.0Q2232 -716 2273.0 -699.5Q2314 -683 2339.0 -651.0Q2364 -619 2364 -575Q2364 -559 2359 -536Q2597 -725 2740 -725Q2793 -725 2793 -685Q2793 -638 2729.5 -558.5Q2666 -479 2581.0 -417.0Q2496 -355 2441 -355Q2407 -355 2381 -369Q2380 -370 2377.0 -370.0Q2374 -370 2374.0 -339.5Q2374 -309 2375.5 -278.5Q2377 -248 2384.0 -196.5Q2391 -145 2404.0 -108.5Q2417 -72 2443.0 -44.0Q2469 -16 2502.5 -16.0Q2536 -16 2607 -48Q2617 -53 2624.5 -53.0Q2632 -53 2632 -49Q2632 -40 2617 -33Q2531 12 2483.0 12.0Q2435 12 2403.5 -22.5Q2372 -57 2360.0 -115.5Q2348 -174 2344.0 -228.5Q2340 -283 2340.0 -345.0Q2340 -407 2337 -427ZM2348 -499Q2340 -476 2330 -455H2362Q2367 -455 2368.0 -446.0Q2369 -437 2370.0 -424.0Q2371 -411 2377.0 -402.5Q2383 -394 2400.5 -384.0Q2418 -374 2441 -374Q2487 -374 2559.5 -436.5Q2632 -499 2685.0 -573.5Q2738 -648 2738 -682Q2738 -700 2720 -700Q2595 -700 2348 -499ZM1902 41Q1925 41 2000.0 -36.0Q2075 -113 2162.0 -233.0Q2249 -353 2292 -452Q2134 -316 2015.5 -171.0Q1897 -26 1897 34Q1897 41 1902 41Z M2787.5 -41.0Q2797 -41 2802.5 -35.0Q2808 -29 2808.0 -18.0Q2808 -7 2793.0 10.0Q2778 27 2767.0 27.0Q2756 27 2751.0 20.5Q2746 14 2746.0 5.5Q2746 -3 2762.0 -22.0Q2778 -41 2787.5 -41.0Z"/></svg>
+    <h2 class="line">made by giulia r.</h2>
+    <p class="detail">31 years at the bench in montegranaro. every ora. carries the initials of the hands that made it.</p>
+   </div></section>
+   <section class="ch" id="at-leather" data-i="11"><div class="copy glass">
+    <p class="meta"><span>five leathers</span><span>drag or tap</span></p>
+    <h2 class="word">pick a leather.</h2>
+    <div class="cw-view"><div class="cw-track" id="cw-track" role="group" aria-label="leather for the shoe on screen"><button type="button" class="cw" data-id="uno-cobalt" aria-pressed="true"><i style="--a:#EEECE8;--b:#2A50E8"></i><b>cobalt</b><small>white nappa, cobalt suede</small></button><button type="button" class="cw" data-id="uno-porcelain" aria-pressed="false"><i style="--a:#ECEAE6;--b:#D9D3C9"></i><b>porcelain</b><small>white nappa, bone suede</small></button><button type="button" class="cw" data-id="uno-noir" aria-pressed="false"><i style="--a:#1D1C1E;--b:#9A5A2E"></i><b>noir</b><small>black nappa, cognac lining</small></button><button type="button" class="cw" data-id="uno-ember" aria-pressed="false"><i style="--a:#ECEAE6;--b:#97491F"></i><b>ember</b><small>white nappa, cognac suede</small></button><button type="button" class="cw" data-id="uno-sand" aria-pressed="false"><i style="--a:#C4A880;--b:#AE8F68"></i><b>sand suede</b><small>all suede, gum sole</small></button></div></div>
+   </div></section>
+   <section class="ch" id="at-pack" data-i="12"><div class="copy glass">
+    <p class="meta"><span>packing</span><span>09:00</span></p>
+    <h2 class="word">packed by hand.</h2>
+    <p class="line">its twin is already waiting inside.</p>
+    <p class="detail">wrapped in tissue, laid toe to heel, and closed into a soft-touch box with the nine on the lid.</p>
+    <dl class="spec"><dt>box</dt><dd>rigid board, soft-touch black</dd><dt>tissue</dt><dd>acid-free</dd><dt>this pair</dt><dd>001 of 300</dd></dl>
+   </div></section>
+   <section class="ch" id="at-drop" data-i="13"><div class="copy glass">
+    <p class="meta"><span>drop 01</span><span>300 pairs</span></p>
+    <h2 class="word">yours next.</h2>
+    <p class="line">300 numbered pairs. when they're gone, they're gone.</p>
+    <div class="ctas"><a class="btn cobalt" href="#uno-cobalt">shop drop 01</a><a class="btn ghost" href="#collection">see all six</a></div>
+   </div></section>
+  </div>
+ </div>
+</section>
+
+<!-- ============================== SERVICES -->
+<section class="page" data-page="services">
+ <div class="wrap page-head">
+  <h1 class="h1" data-reveal>keep them<br>for a decade.</h1>
+  <p class="lede" data-reveal style="--d:1">a stitched sole can be replaced. so can laces, eyelets and a tired heel tab. everything comes back to the bench it was made on.</p>
+ </div>
+ <div class="wrap">
+  <div class="svc">
+   <div><h2 class="h2" data-reveal>resoling.</h2><p class="lede" data-reveal>we cut away the old sole, restitch a new one through the same channel and send them back cleaned and creamed.</p><div class="pricebox" data-reveal><div><b>€85</b><span>per pair</span></div><div><b>3 weeks</b><span>door to door</span></div></div><div class="photo" data-reveal style="margin-top:28px;border-radius:22px;overflow:hidden;border:1px solid var(--line)"><img src="./img/detail-sole.webp" alt="the stitched gum sole of a sand suede uno, close up" loading="lazy"></div></div>
+   <ol class="steps" data-reveal><li><div><b>book it below</b><span>tell us which pair and your size.</span></div></li><li><div><b>post them in our box</b><span>we send a prepaid box with tissue.</span></div></li><li><div><b>giulia restitches the sole</b><span>same bench, same thread count.</span></div></li><li><div><b>back to you</b><span>cleaned, creamed, freshly laced.</span></div></li></ol>
+  </div>
+  <div class="svc">
+   <div><h2 class="h2" data-reveal>made to order.</h2><p class="lede" data-reveal>start from the uno and change what you want. we send swatches first, then make the pair in six weeks.</p><div class="pricebox" data-reveal><div><b>from €520</b><span>per pair</span></div><div><b>6 weeks</b><span>after swatches</span></div></div></div>
+   <div class="opts" data-reveal><div><b>leather</b><span>nappa, suede or nubuck in 14 colours</span></div><div><b>sole</b><span>white, black, gum or the 5 cm alto</span></div><div><b>the nine</b><span>tonal, cobalt or any leather colour</span></div><div><b>heel tab</b><span>your initials pressed in next to g.r.</span></div></div>
+  </div>
+  <div class="svc">
+   <div><h2 class="h2" data-reveal>care and repair.</h2><p class="lede" data-reveal>a care kit for home, and free repairs to stitching and eyelets for the first year.</p><div class="pricebox" data-reveal><div><b>€35</b><span>care kit</span></div><div><b>free</b><span>repairs, year one</span></div></div></div>
+   <ol class="steps" data-reveal><li><div><b>wipe after wear</b><span>a dry cloth, every time.</span></div></li><li><div><b>cream twice a season</b><span>a pea of neutral cream, buffed off after ten minutes.</span></div></li><li><div><b>brush suede dry</b><span>against the nap first, then with it.</span></div></li></ol>
+  </div>
+  <div class="svc" id="book">
+   <div><h2 class="h2" data-reveal>book a service.</h2><p class="lede" data-reveal>we reply within one working day with a prepaid box.</p></div>
+   <form class="form panel service-form" novalidate data-reveal>
+    <div class="row"><label>service<select name="svc"><option>resoling</option><option>made to order</option><option>repair</option><option>care kit</option></select></label><label>your pair<select name="pair"><option>uno cobalt</option><option>uno porcelain</option><option>uno noir</option><option>uno ember</option><option>uno sand suede</option><option>uno alto chalk and ink</option></select></label></div>
+    <div class="row"><label>name<input name="name" autocomplete="name" placeholder="your name"></label><label>email<input name="email" type="email" autocomplete="email" placeholder="you@example.com"></label></div>
+    <label>anything we should know<textarea name="msg" placeholder="size, what's worn, colours you're thinking of"></textarea></label>
+    <div><button class="btn cobalt" type="submit">book the service</button></div>
+    <p class="note" aria-live="polite"></p>
+   </form>
+  </div>
+ </div>
+</section>
+
+<!-- ============================== JOURNAL -->
+<section class="page" data-page="journal">
+ <div class="wrap page-head"><h1 class="h1" data-reveal>the journal.</h1><p class="lede" data-reveal style="--d:1">notes from the bench, the drops and how to look after your pair.</p></div>
+ <div class="wrap" id="journal-list" style="padding-bottom:60px"></div>
+</section>
+
+<!-- ============================== ABOUT + CONTACT -->
+<section class="page" data-page="about">
+ <div class="wrap page-head about-hero">
+  <div><h1 class="h1" data-reveal>one bench.<br>one maker.</h1><p class="lede" data-reveal style="--d:1">ora. is a small atelier in montegranaro, in the shoemaking hills of the marche. giulia r. makes every pair herself, start to finish, in about nine hours.</p></div>
+  <div class="photo" data-reveal style="border-radius:22px;overflow:hidden;border:1px solid var(--line)"><img src="./img/detail-logo.webp" alt="the nine logo patch stitched on the heel quarter of a cobalt uno" loading="lazy"></div>
+ </div>
+ <section class="wrap block" style="padding-top:20px">
+  <div class="values">
+   <div data-reveal><h3 class="h3">made by one person</h3><p>no line, no hand-offs. the initials on the heel tab are the hands that made the pair.</p></div>
+   <div data-reveal style="--d:1"><h3 class="h3">stitched, not glued</h3><p>the sole is sewn through a channel in the rubber, so it can be replaced for as long as the upper lasts.</p></div>
+   <div data-reveal style="--d:2"><h3 class="h3">small, numbered drops</h3><p>we make what one bench can make. drop 01 is 300 pairs, numbered inside the tongue.</p></div>
+  </div>
+ </section>
+ <section class="wrap block faq" style="padding-top:0">
+  <h2 class="h2" data-reveal style="margin-bottom:24px">questions.</h2>
+  <details class="acc"><summary>how do they fit?</summary><p>true to size in eu 38 to 46. if you are between sizes, take the smaller one: nappa gives a little in the first week.</p></details>
+  <details class="acc"><summary>where do you ship?</summary><p>everywhere. pairs ship from the marche in 3 to 5 working days once made.</p></details>
+  <details class="acc"><summary>can I return them?</summary><p>within 30 days if unworn. made-to-order pairs are final, but we will always resize or repair them.</p></details>
+  <details class="acc"><summary>is ora. real?</summary><p>no. ora., giulia r. and montegranaro's newest atelier are a concept made by muhammad hadi to show what a sneaker brand site can feel like.</p></details>
+ </section>
+ <section class="wrap block" style="padding-top:0">
+  <div class="split" style="align-items:start">
+   <div><h2 class="h2" data-reveal>write to the bench.</h2><p class="lede" data-reveal>sizing, orders, press or just to say hello. we answer within a working day.</p><p class="muted" data-reveal style="margin-top:26px">ora. atelier<br>montegranaro, marche, italy</p></div>
+   <form class="form panel contact-form" novalidate data-reveal>
+    <div class="row"><label>name<input name="name" autocomplete="name" placeholder="your name"></label><label>email<input name="email" type="email" autocomplete="email" placeholder="you@example.com"></label></div>
+    <label>message<textarea name="msg" placeholder="what can we help with?"></textarea></label>
+    <div><button class="btn cobalt" type="submit">send the message</button></div>
+    <p class="note" aria-live="polite"></p>
+   </form>
+  </div>
+ </section>
+</section>
+</main>
+
+<footer class="foot">
+ <div class="wrap">
+  <div class="cols">
+   <div><a class="logo" href="#home"><svg><use href="#nine"/></svg>ora.</a><p class="muted" style="max-width:34ch;margin-top:16px">handmade sneakers from one bench in the marche, italy.</p></div>
+   <div><h4>shop</h4><ul><li><a href="#collection">collection</a></li><li><a href="#uno-cobalt">drop 01</a></li><li><a href="#uno-alto">uno alto</a></li></ul></div>
+   <div><h4>ora.</h4><ul><li><a href="#atelier">atelier</a></li><li><a href="#journal">journal</a></li><li><a href="#about">about</a></li></ul></div>
+   <div><h4>help</h4><ul><li><a href="#services">services</a></li><li><a href="#about">sizing and returns</a></li><li><a href="#about">contact</a></li></ul></div>
+  </div>
+  <div class="big" aria-hidden="true">ora.</div>
+  <div class="fine"><span>a concept project by muhammad hadi. ora. and giulia r. are fictional.</span><a href="#home" style="color:inherit">back to the top</a></div>
+ </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="bag glass" id="bag" aria-label="your bag" aria-hidden="true">
+ <header><b class="h3">your bag</b><button class="iconbtn" id="bagx" type="button" aria-label="close bag"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+ <div class="items" id="bagitems"></div>
+ <footer><div class="sum"><span>subtotal</span><span id="bagsum">€0</span></div><button class="btn cobalt" id="checkout" type="button" style="width:100%">check out</button><p class="note" id="bagnote" aria-live="polite"></p></footer>
+</aside>
+</body>
+</html>
