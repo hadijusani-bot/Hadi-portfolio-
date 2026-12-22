@@ -1169,6 +1169,8 @@ document.addEventListener('keydown',e=>{if(!$('#lb').classList.contains('open'))
 /* ---------- pages ---------- */
 const head=(r,h1,room,intro,count,lite,vis)=>`<header class="phead${vis?' hasvis':''}" style="--hb:${r.hb};--hc:${r.hc}">${vis?`<div class="hvis" aria-hidden="true">${vis}</div>`:''}<div class="wrap"><a class="crumb" href="#disciplines" data-cursor="Back"><span aria-hidden="true">←</span> Back to the hall</a><h1>${esc(h1)}</h1><p class="room">${esc(room)}</p><div class="intro"><p>${esc(intro)}</p>${count?`<span class="count">${esc(count)}</span>`:''}</div></div></header>`;
 const roomProjects=k=>P.filter(p=>p.d.includes(k));
+/* projects added later with tools/add_project.py, in the rooms that are laid out by hand */
+const newWork=k=>{const l=P.filter(p=>p.jv&&p.d[0]===k);return l.length?`<div class="sub-h"><h2>New work</h2><span>${l.length} ${l.length>1?'projects':'project'}</span></div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:28px">${l.map(p=>card(p.id)).join('')}</div>`:''};
 const fanI=a=>a.map((x,i)=>`<img class="f${i}" src="${x.startsWith('v:')?vp(x.slice(2)):im(x)}" alt="" loading="lazy">`).join('');
 const VIS={graphic:fanI(['aurastore-rolex','velora-see-beyond','porsche']),video:fanI(['v:hunani-ramsha','v:one-tool','v:yousuf-panwala'])+'<span class="hplay"></span>',photo:fanI(['performance-1','graduation','good-mood']),ui:fanI(['jrb-color','ora-home','cat-app']),ai:`<div class="mini-ui big"><b>O-Level Examiner</b><i>Question paper</i><i>Marking scheme</i><i>Student answer</i><u>Mark exam</u></div>`};
 const GCATS=[['Product & campaign','Product posters, car posters and campaign visuals: one hero object, lit well, with copy that stays out of the way.'],
@@ -1220,6 +1222,7 @@ function pagePhoto(){const r=ROOMS.photography;const list=photoList();
  const fig=(s)=>`<figure style="flex-grow:${(IMG[s][0]/IMG[s][1]).toFixed(3)}"><button data-s="${s}" data-cursor="View" aria-label="View photo full size">${imgTag(s)}</button>${PCAP[s]?`<figcaption>${esc(PCAP[s])}</figcaption>`:''}</figure>`;
  return `<div class="pg">${head(r,r.n,r.room,r.intro,`${list.length} photographs`,true,VIS.photo)}<div class="pbody"><div class="wrap">
  ${PHOTO.map(s=>`<section class="series"><div class="sub-h"><h2>${esc(s.t)}</h2><span>${esc(s.n)}</span></div>${s.rows.map(row=>`<div class="jrow" style="max-width:${Math.round(row.reduce((a,x)=>a+IMG[x][0]/IMG[x][1],0)*600)}px">${row.map(fig).join('')}</div>`).join('')}${s.solo?`<div class="solo">${`<figure style="margin:0"><button data-s="${s.solo[0]}" data-cursor="View" style="padding:0;border:0;background:none;width:100%" aria-label="View photo full size">${imgTag(s.solo[0])}</button></figure>`}<p>${esc(s.solo[1])}</p></div>`:''}</section>`).join('')}
+ ${newWork('photo')}
  </div></div></div>`;}
 function wirePhoto(root){const list=photoList().map(s=>({s,t:PCAP[s]||'Photograph',sub:'Photography'}));$$('[data-s]',root).forEach(b=>b.onclick=()=>lbOpen(list,list.findIndex(x=>x.s===b.dataset.s)));}
 const JRB=[['jrb-cover','Cover'],['jrb-strategy','Strategy'],['jrb-logo','Logo'],['jrb-type','Typography'],['jrb-color','Colour'],['jrb-icons','Icons'],['jrb-imagery','Imagery'],['jrb-personas','Personas'],['jrb-extras','Extras']];
@@ -1252,6 +1255,7 @@ function pageUI(){const r=ROOMS['ui-ux'];
  <div class="sub-h"><h2>Live builds</h2><span>Shipped and online</span></div>
  <a class="linkcard" href="https://haisamjaved.vercel.app" target="_blank" rel="noopener" data-cursor="Visit"><div><h3>Sir Haisam Javed's website</h3><p>Built for an O Level and IGCSE Pakistan Studies tutor, and the front door to his AI examiner. Live at haisamjaved.vercel.app.</p></div><span class="go">Visit the site ↗</span></a>
  <a class="linkcard" href="#ai-chatbots" data-cursor="Explore"><div><h3>O-Level Examiner interface</h3><p>A three-box upload flow with a single “Mark Exam” action. Walk through it in The Lab.</p></div><span class="go">Go to The Lab →</span></a>
+ ${newWork('ui')}
  <p class="muted" style="margin-top:28px">Training: one-month UI/UX design internship at CodeAlpha (layouts, wireframes and prototypes), completed with a certificate and letter of recommendation.</p>
  </div></div></div>`;}
 const STEPS=[['Upload the question paper','PDF, image, text or Word: up to 8 files.','q'],['Upload the marking scheme','The examiner marks only against what this says.','m'],['Upload the student\'s answer','Typed or a photo of handwriting.','a'],['Press “Mark Exam”','Marks and examiner-style feedback come back on the page.','go']];
@@ -1267,6 +1271,7 @@ function pageAI(){const r=ROOMS['ai-chatbots'];
  </div><p class="mockcap">Redrawn from the live tool's layout, with example file names. Open the real examiner to mark an actual answer.</p></div></div>
  <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:36px"><a class="btn solid" href="https://olevel-grader.lovable.app/" target="_blank" rel="noopener" data-cursor="Open">Open the live examiner ↗</a><a class="btn ghost" href="https://haisamjaved.vercel.app" target="_blank" rel="noopener">Sir Haisam's website ↗</a></div>
  <div class="cinfo"><div><h2>Objective</h2><p>Give Pakistan Studies students examiner-style marking on long answers, on demand, using the official mark scheme as the rulebook.</p></div><div><h2>My contribution</h2><p>Designed and built the examiner in Lovable and linked it into Sir Haisam's website, so students reach it from the same place they find his classes.</p></div><div><h2>Also in the lab</h2><p>At The Gullywood Co. I design and build AI-powered bots alongside design and video work.</p></div></div>
+ ${newWork('ai')}
  </div></div></div>`;}
 function wireAI(root){const btns=$$('[data-st]',root),ups=$$('.up',root),mark=$('.mark',root),res=$('#result',root);
  const set=n=>{btns.forEach((b,i)=>b.setAttribute('aria-current',i===n?'step':'false'));ups.forEach((u,i)=>{u.classList.toggle('hot',i===n);u.classList.toggle('done',i<=n&&n<3||n===3)});mark.classList.toggle('hot',n===3);res.classList.toggle('on',n===3)};
